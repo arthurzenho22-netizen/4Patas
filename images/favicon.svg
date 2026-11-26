@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="faviconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2457C5"/>
+      <stop offset="100%" style="stop-color:#4776E8"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="48" fill="url(#faviconGradient)"/>
+  <path d="M30 65 Q35 50 50 45 Q65 40 70 55" stroke="#FFC928" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="38" cy="48" rx="5" ry="6" fill="#FFC928"/>
+  <ellipse cx="62" cy="46" rx="5" ry="6" fill="#FFC928"/>
+  <path d="M40 65 Q50 72 60 65" stroke="#FFC928" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
